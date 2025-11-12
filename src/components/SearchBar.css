@@ -1,0 +1,38 @@
+/* src/components/SearchBar.css */
+.search-bar-container {
+    display: flex;
+    align-items: center;
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    width: 200%;
+}
+
+.search-icon {
+    color: #cccccc;
+    padding: 0 10px;
+}
+
+.search-input {
+    flex-grow: 1;
+    border: none;
+    background: none;
+    padding: 10px;
+    font-size: 1em;
+    color: #ffffff;
+    outline: none;
+}
+
+.search-input::placeholder {
+    color: #888888;
+}
+
+
+
+.filter-btn:hover {
+    background-color: #3a3a3a;
+}
+
+.filter-icon {
+    margin-left: 5px;
+    font-size: 0.7em;
+}

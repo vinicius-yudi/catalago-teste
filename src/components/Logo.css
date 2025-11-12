@@ -1,0 +1,17 @@
+.logo {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.8em;
+    font-weight: 700;
+    text-decoration: none;
+    color: #ffffff;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.logo-text {
+    color: #ffffff;
+}
+
+.logo-dot {
+    color: #00ff99;
+}
